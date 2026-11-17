@@ -287,7 +287,7 @@ MIT — use it however you like.
 
 ## 👤 Author
 
-**Deepak Prajapati**
+**Kumawat Rohan**
 
 Built as a personal project to replace overpriced document tools with something open, fast, and actually useful.
 
